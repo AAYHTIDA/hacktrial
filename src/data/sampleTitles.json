@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "The Great Adventure",
+    "posterUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=300&q=80",
+    "description": "A group of friends embark on a journey across uncharted lands.",
+    "rating": 8.2,
+    "genres": ["Adventure", "Drama"],
+    "year": 2021,
+    "cast": ["Jane Doe", "John Smith"]
+  },
+  {
+    "id": "2",
+    "title": "Space Odyssey",
+    "posterUrl": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=300&q=80",
+    "description": "Explorers venture into the unknown reaches of space.",
+    "rating": 7.8,
+    "genres": ["Sci-Fi", "Action"],
+    "year": 2022,
+    "cast": ["Alice Brown", "Bob White"]
+  },
+  {
+    "id": "3",
+    "title": "Romantic Escape",
+    "posterUrl": "https://images.unsplash.com/photo-1517602302552-471fe67acf66?auto=format&fit=crop&w=300&q=80",
+    "description": "Two strangers meet on vacation and fall in love.",
+    "rating": 7.1,
+    "genres": ["Romance", "Comedy"],
+    "year": 2020,
+    "cast": ["Clara Lee", "Dan Green"]
+  },
+  {
+    "id": "4",
+    "title": "Mystery Manor",
+    "posterUrl": "https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=300&q=80",
+    "description": "A detective investigates secrets in a haunted mansion.",
+    "rating": 8.5,
+    "genres": ["Mystery", "Thriller"],
+    "year": 2023,
+    "cast": ["Eve Black", "Frank Blue"]
+  },
+  {
+    "id": "5",
+    "title": "Comedy Nights",
+    "posterUrl": "https://images.unsplash.com/photo-1468071174046-657d9d351a40?auto=format&fit=crop&w=300&q=80",
+    "description": "A stand-up comedian navigates life and laughter.",
+    "rating": 6.9,
+    "genres": ["Comedy"],
+    "year": 2019,
+    "cast": ["Gina Yellow", "Henry Orange"]
+  },
+  {
+    "id": "6",
+    "title": "Wildlife Wonders",
+    "posterUrl": "https://images.unsplash.com/photo-1465101178521-c1a9136a3b99?auto=format&fit=crop&w=300&q=80",
+    "description": "A documentary exploring the wonders of the animal kingdom.",
+    "rating": 9.0,
+    "genres": ["Documentary", "Nature"],
+    "year": 2021,
+    "cast": ["Narrator: Sam Voice"]
+  },
+  {
+    "id": "7",
+    "title": "Historic Battles",
+    "posterUrl": "https://images.unsplash.com/photo-1468421870903-4df1664ac249?auto=format&fit=crop&w=300&q=80",
+    "description": "Epic retelling of famous battles that shaped history.",
+    "rating": 7.5,
+    "genres": ["History", "Action"],
+    "year": 2018,
+    "cast": ["Ian Red", "Julia Purple"]
+  },
+  {
+    "id": "8",
+    "title": "Future Tech",
+    "posterUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=300&q=80",
+    "description": "A glimpse into the technology of tomorrow.",
+    "rating": 8.0,
+    "genres": ["Sci-Fi", "Documentary"],
+    "year": 2022,
+    "cast": ["Kyle Silver", "Lana Gold"]
+  },
+  {
+    "id": "9",
+    "title": "Family Ties",
+    "posterUrl": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=300&q=80",
+    "description": "A heartwarming series about family bonds and challenges.",
+    "rating": 7.3,
+    "genres": ["Drama", "Family"],
+    "year": 2020,
+    "cast": ["Mona Pink", "Ned Brown"]
+  },
+  {
+    "id": "10",
+    "title": "Island Survival",
+    "posterUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=300&q=80",
+    "description": "Contestants face challenges on a remote island.",
+    "rating": 8.1,
+    "genres": ["Reality", "Adventure"],
+    "year": 2023,
+    "cast": ["Olive Green", "Paul Teal"]
+  },
+  {
+    "id": "11",
+    "title": "Crime Files",
+    "posterUrl": "https://images.unsplash.com/photo-1464655646192-3cb2ace7a67e?auto=format&fit=crop&w=300&q=80",
+    "description": "True crime stories from around the world.",
+    "rating": 7.7,
+    "genres": ["Crime", "Documentary"],
+    "year": 2021,
+    "cast": ["Quinn Indigo", "Rita Cyan"]
+  },
+  {
+    "id": "12",
+    "title": "Super Kids",
+    "posterUrl": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=300&q=80",
+    "description": "Animated adventures of kids with superpowers.",
+    "rating": 6.8,
+    "genres": ["Animation", "Family"],
+    "year": 2019,
+    "cast": ["Sandy Lime", "Tommy Aqua"]
+  }
+]
